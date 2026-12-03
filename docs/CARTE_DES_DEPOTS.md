@@ -20,6 +20,8 @@ Les dépôts de Carabas7L réunissent plusieurs étapes de cette recherche : voc
 
 Le lexique est une référence de consultation : il n’est pas nécessaire de mémoriser tous ses signes avant de lire une publication.
 
+**Complément du 3 décembre 2026 :** [Indétermination et reconnaissance de la liberté](../lexique/ADJONCTION_2026-12-03_LIBERTE.md), en lien avec le Lexique V5 et LAIA-DAIA.
+
 ## Les sept dépôts et leurs rôles
 
 | Dépôt | Rôle et statut de lecture | Ce qui est disponible |
