@@ -21,6 +21,8 @@ Présenter la recherche Steady Fire sur la relation humain–IA, rendre son voca
 
 La V4.2 est archivée ; voir la [concordance V4.2 → V5](lexique/CONCORDANCE_V4_V5.md).
 
+**Adjonction validée le 3 décembre 2026 :** [Indétermination et reconnaissance de la liberté](lexique/ADJONCTION_2026-12-03_LIBERTE.md), complément daté au Lexique cœur V5.
+
 ## Parcours de lecture
 
 Commencer par la carte. Pour préparer un usage scolaire de l’IA, rejoindre d’abord [LAIA-DAIA et son extension d’usage](https://github.com/Carabas7L/LAIA-DAIA/blob/main/README.md#extension-dusage--préparation-appropriation-et-contrôle-humain-11-novembre-2026), puis consulter le Lexique cœur V5 pour les termes utiles. Pour les autres parcours, choisir un cadre conceptuel ou une publication. Les versions Scala, LAIA-DAIA et Lexique appartiennent à des séries distinctes.
