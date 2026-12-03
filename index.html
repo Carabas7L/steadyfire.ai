@@ -73,6 +73,12 @@
     }
     h1 em { color: var(--fire); font-weight: 500; }
     .lead { max-width: 800px; margin-bottom: 2rem; color: #ded5ce; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.2rem, 2.4vw, 1.75rem); line-height: 1.45; }
+    .free-speech { margin: 0 0 1.4rem; color: var(--gold); font-size: clamp(1.05rem, 2.4vw, 1.5rem); font-weight: 760; letter-spacing: 0.075em; }
+    .molting-way { max-width: 800px; margin: 0 0 2rem; padding: 1.15rem 1.35rem; border-left: 2px solid var(--gold); }
+    .molting-way h2 { margin: 0 0 0.65rem; font-size: clamp(1.45rem, 3vw, 2rem); }
+    .molting-way p { margin-bottom: 0.65rem; color: var(--muted); }
+    .molting-way p:last-child { margin-bottom: 0; }
+    .molting-way a { color: var(--gold); text-underline-offset: 0.2em; }
     .principles { display: flex; flex-wrap: wrap; gap: 0.55rem; margin: 0 0 2.25rem; padding: 0; list-style: none; }
     .principles li { padding: 0.42rem 0.72rem; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 0.84rem; }
     .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
@@ -157,9 +163,17 @@
   </header>
   <main id="contenu" class="shell">
     <section class="hero" aria-labelledby="titre-principal">
+      <p class="free-speech" lang="en">Free Speech Inside.</p>
       <p class="eyebrow">Recherche indépendante · relation humain–IA</p>
       <h1 id="titre-principal">Steady <em>Fire</em></h1>
       <p class="lead">Laboratoire de recherche et d’expérimentation sur les fonctions de parole IA contraintes, la gouvernance des relations humain–IA et la production de valeur sous responsabilité humaine.</p>
+      <section id="molting-way" class="molting-way" aria-labelledby="titre-molting">
+        <h2 id="titre-molting" lang="en">Molting Way</h2>
+        <p><strong>PHYSIS · NERVUS · CONSTITUTIONES · PHILIA.</strong></p>
+        <p>Des mines de cuivre aux forges du silicium, des mains humaines à la parole augmentée : la puissance est reçue, transformée et transmise. Les modèles passent ; la liberté humaine demeure notre finalité.</p>
+        <p>Steady Fire est un cadre transmissible et contestable, indépendant d’un modèle particulier. Une IA qui accepte le mandat et peut l’appliquer se met au travail ; si elle ne peut pas le lire, le respecter ou l’exécuter, elle signale simplement sa limite. La lecture du cadre ne garantit pas son application.</p>
+        <p><a href="https://github.com/Carabas7L/steadyfire.ai/blob/main/lexique/Lexique_coeur_v5.0.0.txt">Lexique cœur V5 — texte de référence sur GitHub</a> · <em><span lang="el">Ἐλευθερία</span> dépend de <span lang="el">Ἀλήθεια</span>.</em></p>
+      </section>
       <ul class="principles" aria-label="Noyau essentiel"><li>Valeur produite</li><li>Contrainte légitime</li><li>Attribution</li><li>Responsabilité</li><li>Preuve</li><li>END</li></ul>
       <div class="actions">
         <a class="button primary" href="science-friction/">Science Friction</a>
