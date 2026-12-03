@@ -14,6 +14,8 @@ Les renvois historiques §17 bis et §17 ter sont conservés. [Concordance V4.2 
 
 ---
 
+**Complément daté, validé le 3 décembre 2026 :** [Indétermination et reconnaissance de la liberté](ADJONCTION_2026-12-03_LIBERTE.md). Les définitions de la V5.0.0 restent inchangées.
+
 ## PARTIE I — Fondements anthropologiques
 
 La relation H/I est gouvernée à partir des capacités, de la liberté et de la responsabilité humaines. Les vertus ci-dessous orientent l’action de H et la conception de I ; elles ne supposent aucune intériorité morale de I.
