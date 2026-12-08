@@ -64,6 +64,12 @@
     nav a { text-decoration: none; border-bottom: 1px solid transparent; }
     nav a:hover, nav a:focus-visible { color: var(--text); border-color: var(--fire); outline: none; }
     main { padding-bottom: 5rem; }
+    .gift-notice {
+      margin-top: 1.15rem; padding: 0.85rem 1rem; border: 1px solid var(--line);
+      border-left: 3px solid var(--gold); border-radius: 0.65rem; background: var(--surface-strong);
+    }
+    .gift-notice a { color: var(--gold); text-underline-offset: 0.2em; }
+    .gift-notice a:hover, .gift-notice a:focus-visible { color: var(--text); }
     .hero { min-height: 73vh; display: grid; align-content: center; padding-block: clamp(5rem, 12vw, 9rem); }
     .eyebrow { margin: 0 0 1rem; color: var(--fire); font-size: 0.78rem; font-weight: 760; letter-spacing: 0.15em; text-transform: uppercase; }
     h1, h2, h3, p { margin-top: 0; }
@@ -158,10 +164,14 @@
       <a href="lexique/">Lexique cœur</a>
       <a href="#laboratoire">Laboratoire H/I</a>
       <a href="#science-friction">Science Friction</a>
+      <a href="litterature/conte-de-noel/">Littérature</a>
       <a href="#exploration">Exploration</a>
     </nav>
   </header>
   <main id="contenu" class="shell">
+    <aside class="gift-notice" aria-label="Cadeau de Noël">
+      <a href="litterature/conte-de-noel/"><strong>Littérature</strong> · Cadeau de Noël 2026 — <cite>Les sabots du petit Wolff</cite>, le conte de François Coppée</a>
+    </aside>
     <section class="hero" aria-labelledby="titre-principal">
       <p class="free-speech" lang="en">Free Speech Inside.</p>
       <p class="eyebrow">Recherche indépendante · relation humain–IA</p>
